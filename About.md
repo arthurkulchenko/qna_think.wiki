@@ -1,0 +1,1 @@
+The main goal of a project is gather people who are really experienced in their own professions and help them share wisdom what they earned during becoming qualified specialist. aka stackoverflow
